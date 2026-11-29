@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" fill="none">
+  <style>
+    .line { stroke: #000; }
+    .drop { fill: #000; }
+    @media (prefers-color-scheme: dark) {
+      .line { stroke: #e9edf0; }
+      .drop { fill: #e9edf0; }
+    }
+  </style>
+  <path class="line" d="M3 23.5 11.5 10.5l4 5.5 3-3.75L25 23.5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="drop" cx="17" cy="3.5" r="1.1"/>
+  <circle class="drop" cx="20.5" cy="6.5" r="1.1"/>
+  <circle class="drop" cx="13.5" cy="5.5" r="1.1"/>
+</svg>
